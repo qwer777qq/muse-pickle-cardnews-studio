@@ -24,7 +24,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if not self.valid_origin(): return self.json({'error':'로컬 접속만 허용됩니다.'},403)
         path=urllib.parse.urlparse(self.path).path
-        if path=='/api/status': return self.json({'naver':bool(KEYS['NAVER_OPENAPI_CLIENT_ID'] and KEYS['NAVER_OPENAPI_CLIENT_SECRET']),'google':bool(KEYS['GOOGLE_CSE_API_KEY'] and KEYS['GOOGLE_CSE_ID']),'daum':bool(KEYS['KAKAO_REST_API_KEY']),'version':'0.3.0'})
+        if path=='/api/status': return self.json({'naver':bool(KEYS['NAVER_OPENAPI_CLIENT_ID'] and KEYS['NAVER_OPENAPI_CLIENT_SECRET']),'google':bool(KEYS['GOOGLE_CSE_API_KEY'] and KEYS['GOOGLE_CSE_ID']),'daum':bool(KEYS['KAKAO_REST_API_KEY']),'version':'0.3.1'})
         relative='index.html' if path=='/' else urllib.parse.unquote(path.lstrip('/'))
         target=(ROOT/'web'/relative).resolve()
         if not target.is_relative_to((ROOT/'web').resolve()) or not target.is_file(): return self.json({'error':'파일을 찾을 수 없습니다.'},404)

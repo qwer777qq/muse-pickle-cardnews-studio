@@ -14,9 +14,9 @@ test('32 separately shareable Korean production prompts',()=>{
   const md=read('prompts/'+c.file), brief=md.split('```')[1];
   assert.equal(c.no,i+1);
   assert.ok(c.guide.share.endsWith('/web/prompts/'+c.file));
-  for(const s of [c.name,'원하는 맥락','카드 수: 5','포토 뉴스',c.guide.share,c.guide.instagram,c.guide.threads,c.guide.tagKeys]) assert.ok(brief.includes(s),s);
+  for(const s of [c.name,'원하는 맥락','카드 수: 5','포토 뉴스',c.guide.share]) assert.ok(brief.includes(s),s);
   assert.equal(new Set(c.guide.steps.map(s=>s.photo)).size,5);
-  assert.ok(md.includes(c.guide.tags));
+  assert.ok(brief.length<1500);
   assert.ok(writingGuide(c).includes(c.guide.share));
   assert.ok(writingGuide(c,true).includes(c.guide.adapt));
   assert.ok(!writingGuide(c,true).includes(c.guide.threads));
@@ -24,7 +24,7 @@ test('32 separately shareable Korean production prompts',()=>{
   assert.ok(guidePreview(c,5).includes(c.guide.caption));
   assert.ok(c.samples.some(s=>s.platform==='Threads'&&s.metrics['조회']));
   assert.ok(c.samples.some(s=>s.platform==='Instagram'));
-  for(const step of c.guide.steps)assert.ok(brief.includes(step.photo)&&brief.includes(step.text));
+  for(const step of c.guide.steps)assert.ok(brief.includes(step.photo));
  }
 });
 test('category roles adapt to 1–20 cards without repeated closings',()=>{

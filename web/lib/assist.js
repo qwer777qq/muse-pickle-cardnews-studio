@@ -3,19 +3,18 @@ import {requestedThemes,renderPrompt,similar} from './request.mjs';
 import {styleText} from './layout.js';
 import {api} from './api.js';
 const $=id=>document.getElementById(id);
-const defaultText=`{분야} 카드뉴스를 한국어로 {장수}장 제작해 줘.
-주제는 {주제}
-사용자 관점은 {맥락}
-템플릿은 {템플릿}. {스타일}.
-세로 1080×1350, 원본 사진 좌우 끝과 위아래를 모두 보이게 비율을 유지해. 빈 공간에만 흐린 배경을 연장해. 얼굴과 손발, 의상과 제품을 자르거나 가리지 마. 글자는 비어 있는 곳에만 배치하고 여백이 없으면 아래에 따로 두어 줘.
+const defaultText=`{분야} 실사 카드뉴스 {장수}장. 주제 {주제}, 맥락 {맥락} 우선.
+템플릿 {템플릿}. {스타일}
+1080×1350. 원본 좌우·인물·핵심 부위를 보존하고 사진과 글을 분리해. 장마다 다른 사진, 제목 1~2줄·설명 2~3줄.
 {사진}
-확인한 사실
+확인된 사실
 {사실}
 장별 구성
 {구성}
-한 장이면 즉시 답하고 두 장 이상이면 둘째 장에서 첫 질문에 답해. 최신 이슈는 1분 전부터 6시간 이내까지 확인하고 검색이 안 되면 확인할 항목을 알려 줘. 사진 속 인물과 제목을 맞춰 줘. 서로 다른 사진을 한 번씩만 쓰고 인물을 새로 그리지 마. 출처나 URL, CC 문구는 추가하지 마.
-실제 카드 이미지와 제목·요약글·해시태그·Threads 글을 작성하고 편집용 JSON도 줘.
-{"cards":[{"title":"제목","body":"설명","photoQuery":"행사 인물 장면","kicker":"머리말","highlight":"강조어"}],"title":"제목","caption":"요약글","hashtags":["#주제"],"threadLead":"첫 문장","threads":"본문","threadTopic":"주제 하나"}`;
+첫 질문에 다음 장에서 답해. 한 장이면 답까지 담아. 검색 API로 SNS 구조를 비교하고 포털의 1분~6시간 이내 새 사실을 확인해. 검색 실패·수치 미확인은 밝혀.
+사진·제목 일치를 검수해. 표시 없이 사용 가능한 사진을 쓰고 출처·URL·CC는 출력에서 빼. 필요한 광고 고지는 유지해.
+이미지와 Instagram 제목·요약글·태그, Threads 본문·주제를 완성해. 편집용 JSON도 줘.
+{"cards":[{"title":"제목","body":"설명","photoQuery":"장면","kicker":"머리말","highlight":"강조어"}],"title":"제목","caption":"요약","hashtags":["#주제"],"threadLead":"도입","threads":"본문","threadTopic":"주제"}`;
 export function connect({getState,category,refresh,toast,syncInputs,copy,makePhoto,query}){
  function templatePrompt(text,explicit=false){
   const candidates=requestedThemes(text);
@@ -62,7 +61,7 @@ export function connect({getState,category,refresh,toast,syncInputs,copy,makePho
    }).join('\n')};
   const txt=renderPrompt($('customPrompt').value,values);
   if(!txt.trim())return '';
-  return txt+'\n'+writingGuide(cat,Boolean(s.topic||s.context))+'\n최종 선택은 '+s.template+' 템플릿, '+s.count+'장. '+styleText(s.template);
+  return txt+'\n'+writingGuide(cat,Boolean(s.topic||s.context));
  }
  function updatePreview(){if($('finalDetails').open)$('previewPrompt').value=preparePrompt()}
  $('finalDetails').ontoggle=updatePreview;
