@@ -2,6 +2,8 @@ import {plan,writingGuide} from './guide.mjs';
 import {requestedThemes,renderPrompt,similar} from './request.mjs';
 import {styleText} from './layout.js';
 import {api} from './api.js';
+import {museFiles} from './handoff.mjs';
+import {zip} from './archive.js';
 const $=id=>document.getElementById(id);
 const defaultText=`{분야} 실사 카드뉴스 {장수}장. 주제 {주제}, 맥락 {맥락} 우선.
 템플릿 {템플릿}. {스타일}
@@ -15,7 +17,7 @@ const defaultText=`{분야} 실사 카드뉴스 {장수}장. 주제 {주제}, �
 사진·제목 일치를 검수해. 표시 없이 사용 가능한 사진을 쓰고 출처·URL·CC는 출력에서 빼. 필요한 광고 고지는 유지해.
 이미지와 Instagram 제목·요약글·태그, Threads 본문·주제를 완성해. 편집용 JSON도 줘.
 {"cards":[{"title":"제목","body":"설명","photoQuery":"장면","kicker":"머리말","highlight":"강조어"}],"title":"제목","caption":"요약","hashtags":["#주제"],"threadLead":"도입","threads":"본문","threadTopic":"주제"}`;
-export function connect({getState,category,refresh,toast,syncInputs,copy,makePhoto,query}){
+export function connect({getState,category,refresh,toast,syncInputs,copy,makePhoto,query,download}){
  function templatePrompt(text,explicit=false){
   const candidates=requestedThemes(text);
   const box=$('choices');box.replaceChildren();
@@ -72,12 +74,20 @@ export function connect({getState,category,refresh,toast,syncInputs,copy,makePho
   if(!value)return toast('프롬프트를 입력하세요.');
   copy(value);
  };
+ $('museBundle').onclick=()=>{
+  try{
+   const prompt=preparePrompt();
+   if(!prompt.trim())return toast('프롬프트를 입력하세요.');
+   download(zip(museFiles(getState(),prompt)),'muse-photos-and-prompt.zip');
+   toast('사진 묶음을 저장했습니다. ZIP을 풀고 번호순으로 사진을 뮤즈에 첨부하세요.');
+  }catch(e){toast(e.message)}
+ };
  $('autoFill').onclick=async()=>{
   const s=getState(),provider=$('provider').value,q=query(),status=$('searchStatus'),btn=$('autoFill');
   if(!q||!($('query').value.trim()||$('topic').value.trim()))return toast('주제나 행사·인물을 먼저 입력하세요.');
   const original=s.cards;
   const cache=new Map(),seen=new Set();
-  let added=0;
+  let added=0,failed=0,duplicates=0,small=0,lastError='';
   btn.disabled=true;
   try{
    for(const c of original){
@@ -95,15 +105,15 @@ export function connect({getState,category,refresh,toast,syncInputs,copy,makePho
       const info=await api('/api/image',{id:item.id});
       const photo=await makePhoto(info.dataUrl,item);
       if(getState()!==s||s.cards!==original||query()!==q||c.photo)return;
-      if(original.some(x=>x.photo&&(photo.hash===x.photo.hash||similar(photo.signature,x.photo.signature))))continue;
-      if(Math.min(photo.img.width,photo.img.height)<320)continue;
+      if(original.some(x=>x.photo&&(photo.hash===x.photo.hash||similar(photo.signature,x.photo.signature)))){duplicates++;continue}
+      if(Math.min(photo.img.width,photo.img.height)<320){small++;continue}
       c.photo={...photo,context:keywords+' · '+item.title,indexed:item.indexed||'',candidate:true};
       c.protect=[];c.masks=[];added++;refresh();break;
-     }catch{continue}
+     }catch(e){failed++;lastError=e.message;continue}
     }
    }
-   status.textContent=added+'장 추가 · 빈 카드 '+original.filter(c=>!c.photo).length+'장. 검색순 후보입니다. 장면·촬영일을 확인하세요.';
-  }catch(e){status.textContent=e.message}finally{btn.disabled=false}
+   status.textContent=added+'장 추가 · 빈 카드 '+original.filter(c=>!c.photo).length+'장. 장면·촬영일을 확인하세요.'+(duplicates?' 중복 '+duplicates+'개 제외.':'')+(small?' 작은 사진 '+small+'개 제외.':'')+(failed?' 가져오기 실패 '+failed+'개: '+lastError:'');
+  }catch(e){status.textContent=added+'장 추가 · 빈 카드 '+original.filter(c=>!c.photo).length+'장. '+e.message}finally{btn.disabled=false}
  };
  return reset;
 }

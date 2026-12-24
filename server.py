@@ -24,7 +24,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if not self.valid_origin(): return self.json({'error':'로컬 접속만 허용됩니다.'},403)
         path=urllib.parse.urlparse(self.path).path
-        if path=='/api/status': return self.json({'naver':bool(KEYS['NAVER_OPENAPI_CLIENT_ID'] and KEYS['NAVER_OPENAPI_CLIENT_SECRET']),'google':bool(KEYS['GOOGLE_CSE_API_KEY'] and KEYS['GOOGLE_CSE_ID']),'daum':bool(KEYS['KAKAO_REST_API_KEY']),'version':'0.3.1'})
+        if path=='/api/status': return self.json({'naver':bool(KEYS['NAVER_OPENAPI_CLIENT_ID'] and KEYS['NAVER_OPENAPI_CLIENT_SECRET']),'google':bool(KEYS['GOOGLE_CSE_API_KEY'] and KEYS['GOOGLE_CSE_ID']),'daum':bool(KEYS['KAKAO_REST_API_KEY']),'version':'0.3.2'})
         relative='index.html' if path=='/' else urllib.parse.unquote(path.lstrip('/'))
         target=(ROOT/'web'/relative).resolve()
         if not target.is_relative_to((ROOT/'web').resolve()) or not target.is_file(): return self.json({'error':'파일을 찾을 수 없습니다.'},404)
@@ -45,6 +45,7 @@ class Handler(BaseHTTPRequestHandler):
             if self.path=='/api/news': return self.json({'items':recent_news(q)})
             if self.path=='/api/image':
                 item=CANDIDATES.get(d.get('id'))
+                if d.get('id') and not item: raise ValueError('검색 후보가 만료됐습니다. 사진을 다시 검색하세요.')
                 return self.json(load_image(item['image'] if item else str(d.get('url',''))))
             return self.json({'error':'지원하지 않는 요청입니다.'},404)
         except (ValueError,KeyError,json.JSONDecodeError) as e: return self.json({'error':str(e)},400)
