@@ -1,4 +1,4 @@
-import {writingBrief} from './social.js';
+import {plan,writingGuide} from './guide.mjs';
 import {requestedThemes,renderPrompt,similar} from './request.mjs';
 import {styleText} from './layout.js';
 import {api} from './api.js';
@@ -13,7 +13,7 @@ const defaultText=`{분야} 카드뉴스를 한국어로 {장수}장 제작해 �
 {사실}
 장별 구성
 {구성}
-첫 장 질문에는 2장에서 답하고 사진 속 인물과 제목을 맞춰 줘. 서로 다른 사진을 한 번씩만 쓰고 인물을 새로 그리지 마. 출처나 URL, CC 문구는 추가하지 마.
+한 장이면 즉시 답하고 두 장 이상이면 둘째 장에서 첫 질문에 답해. 최신 이슈는 1분 전부터 6시간 이내까지 확인하고 검색이 안 되면 확인할 항목을 알려 줘. 사진 속 인물과 제목을 맞춰 줘. 서로 다른 사진을 한 번씩만 쓰고 인물을 새로 그리지 마. 출처나 URL, CC 문구는 추가하지 마.
 실제 카드 이미지와 제목·요약글·해시태그·Threads 글을 작성하고 편집용 JSON도 줘.
 {"cards":[{"title":"제목","body":"설명","photoQuery":"행사 인물 장면","kicker":"머리말","highlight":"강조어"}],"title":"제목","caption":"요약글","hashtags":["#주제"],"threadLead":"첫 문장","threads":"본문","threadTopic":"주제 하나"}`;
 export function connect({getState,category,refresh,toast,syncInputs,copy,makePhoto,query}){
@@ -50,15 +50,28 @@ export function connect({getState,category,refresh,toast,syncInputs,copy,makePho
  $('context').onchange=e=>{if(/바꿔|변경|템플릿|스타일|으로|적용|로 해/.test(e.target.value))templatePrompt(e.target.value)};
  $('customPrompt').oninput=e=>{getState().customPrompt=e.target.value;templatePrompt(e.target.value)};
  $('defaultPrompt').onclick=()=>{getState().customPrompt=defaultText;reset()};
- $('prompt').onclick=()=>{
+ function preparePrompt(){
   syncInputs();const s=getState(),cat=category(),n=s.cards.filter(c=>c.photo).length;
-  const values={'주제':s.topic||'6시간 이내의 새 소식','분야':cat.name,'장수':s.count,'맥락':s.context||cat.focus.join(' → '),
+  const values={'주제':s.topic||'6시간 이내의 새 소식','분야':cat.name,'장수':s.count,'맥락':s.context||'분야별 기본 흐름',
    '템플릿':s.template,'스타일':styleText(s.template),'사실':$('facts').value||'원문으로 확인한 사실만 사용해 줘.',
    '사진':n===s.count?'이번에 첨부한 사진만 순서대로 써 줘.':'구글·네이버에서 같은 현장의 최신 실사를 찾아 줘. 못 찾으면 부족한 장수를 알려 줘.',
-   '구성':s.cards.map((c,i)=>(i+1)+'장 '+(c.title||c.focus)+' '+c.body+' '+(c.photoQuery||'')).join('\n')};
+   '구성':plan(cat,s.count).map((step,i)=>{
+    const c=s.cards[i]||{};
+    const custom=[c.title!==c.focus&&c.title!=='주제를 입력하세요'?c.title:'',c.body].filter(Boolean).join(' · ');
+    return (i+1)+'장 '+step.role+(custom?' / 입력 문구 '+custom:'')+(s.context||s.topic?' / 사진 '+(c.photoQuery||'입력한 주제와 이 장의 내용에 맞춰 골라 줘.'):' / 예시 '+step.text+' / 사진 '+(c.photoQuery||step.photo));
+   }).join('\n')};
   const txt=renderPrompt($('customPrompt').value,values);
-  if(!txt.trim())return toast('프롬프트를 입력하세요.');
-  copy(txt+'\n'+writingBrief(cat)+'\n최종 선택은 '+s.template+' 템플릿, '+s.count+'장. '+styleText(s.template));
+  if(!txt.trim())return '';
+  return txt+'\n'+writingGuide(cat,Boolean(s.topic||s.context))+'\n최종 선택은 '+s.template+' 템플릿, '+s.count+'장. '+styleText(s.template);
+ }
+ function updatePreview(){if($('finalDetails').open)$('previewPrompt').value=preparePrompt()}
+ $('finalDetails').ontoggle=updatePreview;
+ document.addEventListener('change',updatePreview);
+ document.addEventListener('click',()=>queueMicrotask(updatePreview));
+ $('prompt').onclick=()=>{
+  const value=preparePrompt();
+  if(!value)return toast('프롬프트를 입력하세요.');
+  copy(value);
  };
  $('autoFill').onclick=async()=>{
   const s=getState(),provider=$('provider').value,q=query(),status=$('searchStatus'),btn=$('autoFill');
