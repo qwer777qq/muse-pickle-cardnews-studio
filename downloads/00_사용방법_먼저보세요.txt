@@ -1,0 +1,168 @@
+﻿[메모장으로 받기]
+이 파일: https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/00_%EC%82%AC%EC%9A%A9%EB%B0%A9%EB%B2%95_%EB%A8%BC%EC%A0%80%EB%B3%B4%EC%84%B8%EC%9A%94.txt
+32개 분야 전체: https://github.com/qwer777qq/muse-pickle-cardnews-studio/tree/main/downloads
+휴대폰: 링크를 열고 글을 길게 눌러 전체 복사. PC: 링크를 열고 Ctrl+S로 저장.
+
+숏폼 영상 프롬프트 32종 사용방법
+메타 뮤즈 · 피클용
+
+■ 준비물
+
+- 휴대폰에 메타 뮤즈 또는 피클 앱
+
+- 참고 사진 1장 (내 가게, 내 제품, 본인 사진 등)
+
+- 내 주제 한 줄 (예: 무선 청소기)
+
+■ 만드는 순서
+
+1. 내 분야 파일을 엽니다. 예: 05_상품리뷰.txt
+
+2. '한 번에 넣는 프롬프트'를 길게 눌러 전부 복사합니다.
+
+3. '(여기에 입력)'을 지우고 내 주제를 적습니다.
+
+4. 앱 채팅창에 붙여 넣습니다.
+
+5. 참고 사진을 함께 첨부하고 보냅니다.
+
+6. 앱이 컷 구성을 보여 주면 대사를 먼저 읽어 봅니다.
+
+7. 전체를 만들기 전에 1컷만 먼저 만듭니다.
+
+8. 마음에 들면 나머지 컷을 만듭니다.
+
+■ 피클에서 해 보니
+
+- 쇼호스트 영상을 부탁하니 15초씩 3컷으로 나눠 줬습니다.
+
+- '1컷 샘플 생성'을 누르니 1분 정도 뒤에 15초 영상이 나왔습니다.
+
+- 목소리와 입 모양까지 함께 만들어졌습니다.
+
+- 만들 때마다 하루 사용량이 줄어듭니다. '나의 피클'에서 확인하세요.
+
+■ 꼭 확인할 것
+
+- 제품이 중간에 다른 모양으로 바뀌지 않는지 봅니다. 실제 테스트에서 휴대폰이 첫 2초 사이에 다른 기종으로 바뀌었습니다.
+
+- 제품 영상은 실물 사진을 꼭 첨부합니다.
+
+- 손가락 개수와 얼굴이 자연스러운지 봅니다.
+
+- 대사에 확인하지 않은 가격이나 효과가 없는지 봅니다.
+
+■ 막힐 때 이렇게 말하세요
+
+- 제품이 바뀌면: "첨부한 사진과 같은 제품으로 처음부터 끝까지 유지해서 이 컷만 다시 만들어 줘."
+
+- 얼굴이 바뀌면: "1컷과 같은 사람, 같은 옷으로 이 컷만 다시 만들어 줘."
+
+- 길이가 짧으면: 파일 아래쪽 '컷별 프롬프트'를 하나씩 넣습니다.
+
+- 화면에 이상한 글자가 나오면: "화면 글자는 모두 빼 줘." 자막은 편집 앱에서 넣습니다.
+
+■ 사람 얼굴을 쓸 때
+
+- 본인이나 허락받은 사람의 사진만 사용합니다.
+
+- 유명인 소식은 사용 허락을 받은 사진을 그대로 보여 주는 방식으로만 만듭니다.
+
+■ 분야 목록 (분야별 메모장 링크)
+
+01 맛집  -  "이 가격에 이게 나와요?"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/01_%EB%A7%9B%EC%A7%91.txt
+
+02 국내여행  -  "기차에서 내리면 바로 이 풍경"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/02_%EA%B5%AD%EB%82%B4%EC%97%AC%ED%96%89.txt
+
+03 패션·미용  -  "셔츠 이렇게 넣어 입어 보세요"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/03_%ED%8C%A8%EC%85%98_%EB%AF%B8%EC%9A%A9.txt
+
+04 세계여행  -  "아이랑 하루, 여기까지 됩니다"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/04_%EC%84%B8%EA%B3%84%EC%97%AC%ED%96%89.txt
+
+05 상품리뷰  -  "이거 진짜 되나 써봤습니다"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/05_%EC%83%81%ED%92%88%EB%A6%AC%EB%B7%B0.txt
+
+06 일상·생각  -  "말 대신 이걸 놓고 나왔어요"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/06_%EC%9D%BC%EC%83%81_%EC%83%9D%EA%B0%81.txt
+
+07 육아·결혼  -  "오늘 처음 걸었어요"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/07_%EC%9C%A1%EC%95%84_%EA%B2%B0%ED%98%BC.txt
+
+08 요리·레시피  -  "재료 3개로 끝"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/08_%EC%9A%94%EB%A6%AC_%EB%A0%88%EC%8B%9C%ED%94%BC.txt
+
+09 비즈니스·경제  -  "물가가 오르면 뭐부터 볼까요?"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/09_%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4_%EA%B2%BD%EC%A0%9C.txt
+
+10 건강·의학  -  "이거 거꾸로 알고 계셨죠?"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/10_%EA%B1%B4%EA%B0%95_%EC%9D%98%ED%95%99.txt
+
+11 스포츠  -  "이 장면 아직도 기억나요"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/11_%EC%8A%A4%ED%8F%AC%EC%B8%A0.txt
+
+12 스타·연예인  -  "오늘 화제 TOP3"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/12_%EC%8A%A4%ED%83%80_%EC%97%B0%EC%98%88%EC%9D%B8.txt
+
+13 인테리어·DIY  -  "3평 방 이렇게 바꿨어요"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/13_%EC%9D%B8%ED%85%8C%EB%A6%AC%EC%96%B4_DIY.txt
+
+14 IT·컴퓨터  -  "매일 쓰는데 이건 몰랐어요"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/14_IT_%EC%BB%B4%ED%93%A8%ED%84%B0.txt
+
+15 영화  -  "이 장면 때문에 다시 봤어요"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/15_%EC%98%81%ED%99%94.txt
+
+16 자동차  -  "출근길 40초 리뷰"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/16_%EC%9E%90%EB%8F%99%EC%B0%A8.txt
+
+17 취미  -  "주말 3시간 취미로 만든 것"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/17_%EC%B7%A8%EB%AF%B8.txt
+
+18 교육·학문  -  "노트 한 장으로 줄이는 법"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/18_%EA%B5%90%EC%9C%A1_%ED%95%99%EB%AC%B8.txt
+
+19 게임  -  "이 방법 아무도 몰라요"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/19_%EA%B2%8C%EC%9E%84.txt
+
+20 방송  -  "이 반응 실화예요?"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/20_%EB%B0%A9%EC%86%A1.txt
+
+21 드라마  -  "그 자료, 제가 만들었습니다"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/21_%EB%93%9C%EB%9D%BC%EB%A7%88.txt
+
+22 반려동물  -  "방석을 샀는데 왜 거기서 자니"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/22_%EB%B0%98%EB%A0%A4%EB%8F%99%EB%AC%BC.txt
+
+23 공연·전시  -  "여기 사진 맛집이에요"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/23_%EA%B3%B5%EC%97%B0_%EC%A0%84%EC%8B%9C.txt
+
+24 문학·책  -  "이 책 읽고 바뀐 것 하나"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/24_%EB%AC%B8%ED%95%99_%EC%B1%85.txt
+
+25 음악  -  "퇴근하고 딱 한 소절만"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/25_%EC%9D%8C%EC%95%85.txt
+
+26 사회·정치  -  "오늘 꼭 알아야 할 한 가지"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/26_%EC%82%AC%ED%9A%8C_%EC%A0%95%EC%B9%98.txt
+
+27 만화·애니  -  "알람을 껐는데 왜 울리지?"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/27_%EB%A7%8C%ED%99%94_%EC%95%A0%EB%8B%88.txt
+
+28 어학·외국어  -  "이 말 영어로 하면 이상해요"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/28_%EC%96%B4%ED%95%99_%EC%99%B8%EA%B5%AD%EC%96%B4.txt
+
+29 원예·재배  -  "이 작은 순, 그냥 둬도 될까요?"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/29_%EC%9B%90%EC%98%88_%EC%9E%AC%EB%B0%B0.txt
+
+30 사진  -  "부탁할 사람이 없을 때 찍는 법"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/30_%EC%82%AC%EC%A7%84.txt
+
+31 좋은글·이미지  -  "오늘은 천천히 가도 됩니다"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/31_%EC%A2%8B%EC%9D%80%EA%B8%80_%EC%9D%B4%EB%AF%B8%EC%A7%80.txt
+
+32 미술·디자인  -  "펜 하나로 끝까지"
+   https://raw.githubusercontent.com/qwer777qq/muse-pickle-cardnews-studio/main/downloads/32_%EB%AF%B8%EC%88%A0_%EB%94%94%EC%9E%90%EC%9D%B8.txt
+
