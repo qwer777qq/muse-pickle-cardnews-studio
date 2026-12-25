@@ -1,0 +1,1182 @@
+[
+ {
+  "no": 1,
+  "name": "맛집",
+  "format": "맛집 소개",
+  "place": "김이 오르는 노포 식당 테이블",
+  "who": "30대 한국 남성 푸드 크리에이터",
+  "act": "메뉴를 한 입 먹고 놀란 표정으로 카메라에 맛을 설명",
+  "scene": "막 나온 음식 위로 김이 피어오르는 초근접",
+  "hook": "이 가격에 이게 나와요?",
+  "camera": "음식→얼굴로 천천히 틸트업, 마지막은 가게 외관 와이드",
+  "light": "따뜻한 텅스텐 조명",
+  "detail": "윤기 나는 국물, 젓가락으로 들어 올리는 면발, 반찬 구성",
+  "flow": [
+   "가격·메뉴 구성",
+   "먹는 반응",
+   "추천 포인트 1개"
+  ],
+  "pattern": "가격 증명 질문 + 첫입 리액션",
+  "caution": "",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/XI2QgachNWc",
+    "views": 20315777,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/wJF4UfbtnUg",
+    "views": 14493863,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 2,
+  "name": "국내여행",
+  "format": "국내 여행지 소개",
+  "place": "이국적인 분위기의 한국 바닷가 마을 골목",
+  "who": "20대 한국 여성 여행 크리에이터",
+  "act": "골목을 걸으며 뒤돌아 카메라에 여행지를 소개",
+  "scene": "푸른 바다가 갑자기 열리는 골목 끝 장면",
+  "hook": "기차에서 내리면 바로 이 풍경",
+  "camera": "짐벌 팔로우샷 → 드론처럼 상승하는 와이드",
+  "light": "맑은 오후 자연광",
+  "detail": "파도, 바람에 흔들리는 머리카락, 이정표",
+  "flow": [
+   "장소 반전",
+   "동선 3곳",
+   "가는 방법"
+  ],
+  "pattern": "‘해외 같은 국내’ 반전 + TOP 리스트",
+  "caution": "",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/lvjvjhcpES4",
+    "views": 13905677,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/3QwQUCs31nk",
+    "views": 10148473,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "Threads",
+    "url": "https://www.threads.com/@jmangki/post/DTXpGOrEf2Y",
+    "views": 130000,
+    "basis": "기존 BENCHMARKS 기록"
+   }
+  ]
+ },
+ {
+  "no": 3,
+  "name": "패션·미용",
+  "format": "코디 꿀팁",
+  "place": "밝은 화이트 드레스룸 전신 거울 앞",
+  "who": "20대 한국 여성 패션 크리에이터",
+  "act": "오버핏 셔츠를 한 번에 넣어 입는 동작을 시연",
+  "scene": "헐렁한 셔츠가 한 동작에 정리되는 비포·애프터",
+  "hook": "셔츠 이렇게 넣어 입어 보세요",
+  "camera": "전신 고정샷 → 손동작 클로즈업 → 360도 회전",
+  "light": "부드러운 소프트박스 조명",
+  "detail": "원단 주름, 단추, 허리 라인 변화",
+  "flow": [
+   "문제",
+   "손동작 1개",
+   "완성 전신"
+  ],
+  "pattern": "한 동작 꿀팁 + 비포·애프터",
+  "caution": "",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/ofO4-Mw0xzU",
+    "views": 75623905,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/dViauUPpX_0",
+    "views": 24860203,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 4,
+  "name": "세계여행",
+  "format": "해외 여행 브이로그",
+  "place": "눈 덮인 일본 홋카이도 거리",
+  "who": "30대 한국 부부와 5살 아이",
+  "act": "아이 손을 잡고 걸으며 아빠가 카메라에 여행 팁을 말함",
+  "scene": "아이가 눈밭으로 뛰어드는 슬로모션",
+  "hook": "아이랑 하루, 여기까지 됩니다",
+  "camera": "아이 눈높이 로우앵글 팔로우 → 거리 와이드",
+  "light": "차가운 겨울 자연광, 따뜻한 상점 불빛",
+  "detail": "입김, 눈송이, 두꺼운 패딩 질감",
+  "flow": [
+   "도전 설정",
+   "하루 동선",
+   "비용·꿀팁"
+  ],
+  "pattern": "가족 도전형 + 감정 장면",
+  "caution": "",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/g9TXLAbc-1Q",
+    "views": 25272661,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/isZtyY4vfFU",
+    "views": 18530810,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 5,
+  "name": "상품리뷰",
+  "format": "생활 제품 리뷰",
+  "place": "정돈된 거실 책장 옆",
+  "who": "30대 한국 남성 리뷰어",
+  "act": "제품을 꺼내 실제로 작동시키며 설명",
+  "scene": "제품이 작동하는 순간의 의외의 장면",
+  "hook": "이거 진짜 되나 써봤습니다",
+  "camera": "제품 매크로 → 손 조작 → 사용자 반응 미디엄샷",
+  "light": "깔끔한 데이라이트 조명",
+  "detail": "버튼, 소재, 크기 비교(손과 함께)",
+  "flow": [
+   "실제로 작동하는 모습",
+   "아쉬운 점 하나",
+   "어떤 사람에게 맞는지"
+  ],
+  "pattern": "내돈내산 의심 해소형",
+  "caution": "",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/6aHqQyDhMBg",
+    "views": 17480275,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/OJp4ScTzZWM",
+    "views": 6520981,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 6,
+  "name": "일상·생각",
+  "format": "일상 브이로그",
+  "place": "아침 햇살이 드는 작은 아파트 부엌",
+  "who": "40대 한국 부부",
+  "act": "말없이 도시락을 싸다가 눈이 마주치고 웃는 장면",
+  "scene": "도시락 옆에 작은 쪽지를 놓는 손",
+  "hook": "말 대신 이걸 놓고 나왔어요",
+  "camera": "핸드헬드 관찰 시점 → 손 클로즈업 → 두 사람 투샷",
+  "light": "따뜻한 아침 자연광",
+  "detail": "김이 나는 밥, 반찬 칸, 메모지",
+  "flow": [
+   "상황",
+   "작은 행동",
+   "반전 감정"
+  ],
+  "pattern": "공감 상황극 + 반전",
+  "caution": "",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/Maa4be2ORPM",
+    "views": 126648907,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/rG-EE2vzQuw",
+    "views": 24584153,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 7,
+  "name": "육아·결혼",
+  "format": "육아 일상",
+  "place": "아기 매트가 깔린 밝은 거실",
+  "who": "돌 지난 한국 아기와 30대 엄마",
+  "act": "아기가 처음으로 걸음을 떼고 엄마가 놀라 박수",
+  "scene": "아기가 흔들리며 한 발을 떼는 순간",
+  "hook": "오늘 처음 걸었어요",
+  "camera": "아기 눈높이 로우앵글 고정 → 엄마 얼굴 반응 컷",
+  "light": "부드러운 창가 자연광",
+  "detail": "아기 볼, 작은 발, 장난감 소품",
+  "flow": [
+   "기대",
+   "결정적 순간",
+   "가족 반응"
+  ],
+  "pattern": "결정적 순간 + 부모 리액션",
+  "caution": "",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/c8MVxDKS2II",
+    "views": 27129143,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/RVSKkOhIpo0",
+    "views": 25080057,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "Threads",
+    "url": "https://www.threads.com/@its.haeun__/post/DUcQHxAkvQM",
+    "views": 160000,
+    "basis": "기존 BENCHMARKS 기록"
+   }
+  ]
+ },
+ {
+  "no": 8,
+  "name": "요리·레시피",
+  "format": "간단 레시피",
+  "place": "나무 도마가 있는 모던 주방",
+  "who": "30대 한국 여성 요리 크리에이터",
+  "act": "재료를 썰고 볶아 완성 요리를 담음",
+  "scene": "완성된 요리 단면이 갈라지는 초근접",
+  "hook": "재료 3개로 끝",
+  "camera": "탑뷰 → 측면 매크로 → 완성 플레이팅 돌리인",
+  "light": "밝고 선명한 키친 조명",
+  "detail": "기름 튀는 소리 느낌, 김, 소스 윤기, 손 동작 정확도",
+  "flow": [
+   "완성 먼저",
+   "재료",
+   "순서 3단계"
+  ],
+  "pattern": "완성샷 선공개 + 재료 수 강조",
+  "caution": "",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/YHe50I2bBX8",
+    "views": 104725109,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/bcpBOuQBvEc",
+    "views": 80403284,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "Threads",
+    "url": "https://www.threads.com/@smile_sj_/post/DZbg6DIkj6z",
+    "views": 150000,
+    "basis": "기존 BENCHMARKS 기록"
+   }
+  ]
+ },
+ {
+  "no": 9,
+  "name": "비즈니스·경제",
+  "format": "경제 상식 해설",
+  "place": "모니터 그래프가 보이는 깔끔한 사무실",
+  "who": "40대 한국 남성 경제 해설가",
+  "act": "카메라를 보며 핵심 개념 하나를 쉽게 설명",
+  "scene": "그래프가 급락하는 화면 앞에서 돌아보는 장면",
+  "hook": "물가가 오르면 뭐부터 볼까요?",
+  "camera": "미디엄샷 천천히 돌리인 → 그래프 인서트",
+  "light": "차분한 오피스 조명",
+  "detail": "정장 질감, 손짓, 화면 그래프(숫자 없이 추세만)",
+  "flow": [
+   "질문",
+   "개념 1개",
+   "오늘 할 행동"
+  ],
+  "pattern": "생활 질문형",
+  "caution": "수익 보장 금지",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/RDEO7tKznSM",
+    "views": 5283600,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/l2Eg-b-YAQw",
+    "views": 3864806,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "Threads",
+    "url": "https://www.threads.com/@2_life_33/post/DhSREVkkmjG",
+    "views": 120000,
+    "basis": "기존 BENCHMARKS 기록"
+   }
+  ]
+ },
+ {
+  "no": 10,
+  "name": "건강·의학",
+  "format": "건강 상식",
+  "place": "밝은 가정 주방 식탁",
+  "who": "50대 한국 여성",
+  "act": "식재료를 들어 보이며 생활 건강 팁을 설명",
+  "scene": "흔히 하는 잘못된 습관을 X 표시로 멈추는 장면",
+  "hook": "이거 거꾸로 알고 계셨죠?",
+  "camera": "식재료 클로즈업 → 인물 미디엄샷",
+  "light": "깨끗한 화이트 자연광",
+  "detail": "채소 질감, 물방울, 그릇",
+  "flow": [
+   "착각",
+   "바른 방법",
+   "주의 대상"
+  ],
+  "pattern": "착각 교정형",
+  "caution": "진단·치료 단정 금지",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/Lw-2fxZa0BM",
+    "views": 6387486,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/WzjPQtvDOis",
+    "views": 3305744,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 11,
+  "name": "스포츠",
+  "format": "스포츠 하이라이트 재연",
+  "place": "실내 농구 코트",
+  "who": "20대 한국 남성 아마추어 선수",
+  "act": "마지막 순간 슛을 던지고 공이 들어가는 장면",
+  "scene": "버저 직전 공이 공중에 뜬 슬로모션",
+  "hook": "이 장면 아직도 기억나요",
+  "camera": "로우앵글 슬로모션 → 관중석 반응 와이드",
+  "light": "경기장 하이라이트 조명",
+  "detail": "땀방울, 공 회전, 운동화 마찰",
+  "flow": [
+   "긴장",
+   "결정적 동작",
+   "환호"
+  ],
+  "pattern": "결정적 순간 슬로모션",
+  "caution": "실제 선수·구단 표현 금지",
+  "photo_news": true,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/IvVzVN_915I",
+    "views": 4473439,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/2ULdSaf1KWM",
+    "views": 4428401,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 12,
+  "name": "스타·연예인",
+  "format": "연예 소식 카드형 영상",
+  "place": "뉴스 스튜디오 스타일 세트",
+  "who": "가상의 20대 한국 여성 엔터 리포터",
+  "act": "카메라를 보며 오늘의 화제를 세 가지로 정리",
+  "scene": "리포터가 놀란 표정으로 화면을 가리키는 장면",
+  "hook": "오늘 화제 TOP3",
+  "camera": "미디엄샷 → 옆 화면 그래픽 여백으로 패닝",
+  "light": "밝은 방송 조명",
+  "detail": "마이크, 큐카드, 화면 여백",
+  "flow": [
+   "첫 번째 소식, 첨부 사진 한 장",
+   "두 번째 소식, 다른 첨부 사진",
+   "세 번째 소식과 확인된 사실 정리"
+  ],
+  "pattern": "TOP 리스트",
+  "caution": "실존 연예인 얼굴 생성 금지",
+  "photo_news": true,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/Si1FB0hB8HM",
+    "views": 27124566,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/yrvbuo9rrmI",
+    "views": 13329262,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 13,
+  "name": "인테리어·DIY",
+  "format": "작은 방 인테리어",
+  "place": "3평 원룸",
+  "who": "30대 한국 남성",
+  "act": "가구를 옮겨 공간을 바꾸는 과정을 보여줌",
+  "scene": "좁은 방이 넓어 보이는 비포·애프터 전환",
+  "hook": "3평 방 이렇게 바꿨어요",
+  "camera": "문 앞 고정 와이드 → 타임랩스 → 완성 돌리인",
+  "light": "따뜻한 간접 조명",
+  "detail": "원목 질감, 수납 디테일, 조명 변화",
+  "flow": [
+   "비포",
+   "배치 원리 1개",
+   "애프터"
+  ],
+  "pattern": "공간 비포·애프터",
+  "caution": "",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/tCbm_iSrjjw",
+    "views": 16115339,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/1sduEpIBZm4",
+    "views": 7283175,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 14,
+  "name": "IT·컴퓨터",
+  "format": "스마트폰 꿀팁",
+  "place": "깔끔한 데스크 위",
+  "who": "30대 한국 여성 IT 크리에이터",
+  "act": "스마트폰 설정 화면을 보여주며 숨은 기능을 시연",
+  "scene": "화면이 바뀌는 순간 놀라는 표정",
+  "hook": "매일 쓰는데 이건 몰랐어요",
+  "camera": "폰 화면 오버숄더 → 손가락 클로즈업 → 얼굴 반응",
+  "light": "중립 데이라이트",
+  "detail": "실제처럼 구동되는 폰 화면, 정확한 손가락 터치",
+  "flow": [
+   "숨은 기능",
+   "설정 순서",
+   "활용 예"
+  ],
+  "pattern": "숨은 기능 발견형",
+  "caution": "특정 기종 UI 단정 금지",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/iQS8YZlnEVg",
+    "views": 799672,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/r37H3KIK3CM",
+    "views": 468759,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 15,
+  "name": "영화",
+  "format": "영화 줄거리 요약",
+  "place": "어두운 극장 좌석",
+  "who": "30대 한국 남성 영화 해설자",
+  "act": "스크린 빛을 받으며 이야기의 반전을 속삭이듯 설명",
+  "scene": "스크린 빛이 얼굴에 번쩍 비치는 순간",
+  "hook": "이 장면 때문에 다시 봤어요",
+  "camera": "얼굴 클로즈업 → 스크린 실루엣 와이드",
+  "light": "스크린 반사광, 시네마틱 대비",
+  "detail": "팝콘, 좌석 질감, 빛 번짐",
+  "flow": [
+   "상황",
+   "갈등",
+   "반전 직전 멈춤"
+  ],
+  "pattern": "반전 궁금증",
+  "caution": "실제 영화 장면·포스터 사용 금지",
+  "photo_news": true,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/G8iEZ_TST3M",
+    "views": 26097726,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/8PVPtGa2lXs",
+    "views": 12128871,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 16,
+  "name": "자동차",
+  "format": "자동차 리뷰",
+  "place": "새벽 도심 도로",
+  "who": "30대 한국 남성 자동차 리뷰어",
+  "act": "운전석에서 출근길 주행감을 설명",
+  "scene": "헤드라이트가 켜지며 차가 출발하는 장면",
+  "hook": "출근길 40초 리뷰",
+  "camera": "차 외관 로우앵글 → 운전석 측면 → 도로 팔로우",
+  "light": "블루아워 도시 조명",
+  "detail": "실내 질감, 계기판, 와이퍼",
+  "flow": [
+   "첫인상",
+   "장점 2개",
+   "아쉬운 점 1개"
+  ],
+  "pattern": "출근길 실사용형",
+  "caution": "제원 수치 단정 금지",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/Hw7U_9unPEg",
+    "views": 822984,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/AVMXFmgyXh0",
+    "views": 650859,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "Threads",
+    "url": "https://www.threads.com/@namheeheee/post/Dg_OphsGKjz",
+    "views": 100000,
+    "basis": "기존 BENCHMARKS 기록"
+   }
+  ]
+ },
+ {
+  "no": 17,
+  "name": "취미",
+  "format": "취미 체험",
+  "place": "주말 공방 작업대",
+  "who": "40대 한국 여성",
+  "act": "가죽 공예로 작은 지갑을 완성하는 과정",
+  "scene": "마지막 바느질을 당기는 손 클로즈업",
+  "hook": "주말 3시간 취미로 만든 것",
+  "camera": "작업대 탑뷰 → 손 매크로 → 완성품 들어 보이기",
+  "light": "따뜻한 작업등",
+  "detail": "가죽 결, 실, 도구 질감",
+  "flow": [
+   "결과 먼저",
+   "과정 3단계",
+   "준비물"
+  ],
+  "pattern": "완성품 선공개",
+  "caution": "",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/js9Vk0YRYQU",
+    "views": 4272227,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/iJeQMadnybM",
+    "views": 3854331,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 18,
+  "name": "교육·학문",
+  "format": "공부법",
+  "place": "새벽 책상 스탠드 아래",
+  "who": "20대 한국 여성 수험생",
+  "act": "노트에 정리하며 공부법 하나를 설명",
+  "scene": "빽빽한 노트가 한 장으로 정리되는 전환",
+  "hook": "노트 한 장으로 줄이는 법",
+  "camera": "책상 탑뷰 → 인물 정면 미디엄샷",
+  "light": "스탠드 노란 조명",
+  "detail": "펜 끝, 형광펜, 페이지 넘김",
+  "flow": [
+   "문제",
+   "방법 1개",
+   "오늘 적용"
+  ],
+  "pattern": "방법 1개 약속형",
+  "caution": "성적 보장 금지",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/ASK0ymRfyas",
+    "views": 12105670,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/ngTLDEAALXo",
+    "views": 8009844,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 19,
+  "name": "게임",
+  "format": "게임 공략",
+  "place": "RGB 조명의 게이밍 방",
+  "who": "20대 한국 남성 게이머",
+  "act": "모니터를 보며 공략 포인트를 빠르게 설명",
+  "scene": "화면 속 캐릭터가 위기에서 탈출하는 순간 환호",
+  "hook": "이 방법 아무도 몰라요",
+  "camera": "모니터 오버숄더 → 얼굴 리액션 클로즈업",
+  "light": "네온 RGB 조명",
+  "detail": "키보드 불빛, 헤드셋, 손가락 움직임",
+  "flow": [
+   "위기",
+   "공략 1개",
+   "결과"
+  ],
+  "pattern": "비밀 공략",
+  "caution": "실제 게임 화면 복제 금지",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/HCLhEh1nSsE",
+    "views": 39345819,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/x4AqoGnRKXI",
+    "views": 33239719,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 20,
+  "name": "방송",
+  "format": "예능 리액션",
+  "place": "토크쇼 스튜디오",
+  "who": "가상의 한국 출연자 3명",
+  "act": "한 출연자의 말에 나머지가 빵 터지는 장면",
+  "scene": "모두가 동시에 웃음이 터지는 순간",
+  "hook": "이 반응 실화예요?",
+  "camera": "와이드 → 빠른 리액션 컷 → 투샷",
+  "light": "밝은 예능 조명",
+  "detail": "의상 색감, 손뼉, 자막 여백",
+  "flow": [
+   "상황",
+   "한마디",
+   "리액션"
+  ],
+  "pattern": "리액션 중심",
+  "caution": "실제 프로그램·출연자 재현 금지",
+  "photo_news": true,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/3HiilH0i5ao",
+    "views": 35315332,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/ZqmbqyXaZ1g",
+    "views": 26534940,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "Threads",
+    "url": "https://www.threads.com/@worker_n_writer/post/DhJcuGWk8-o",
+    "views": 370000,
+    "basis": "기존 BENCHMARKS 기록"
+   }
+  ]
+ },
+ {
+  "no": 21,
+  "name": "드라마",
+  "format": "짧은 드라마",
+  "place": "늦은 저녁 회의실",
+  "who": "가상의 30대 한국 여성 직원과 상사",
+  "act": "회의실에서 조용히 자료를 내밀어 오해를 바로잡는 장면",
+  "scene": "주인공이 천천히 고개를 드는 클로즈업",
+  "hook": "그 자료, 제가 만들었습니다",
+  "camera": "투샷 → 얼굴 교차 클로즈업 → 주변 반응",
+  "light": "차가운 시네마틱 조명",
+  "detail": "정장 질감, 눈빛, 미세한 표정 변화",
+  "flow": [
+   "무시",
+   "반격 한마디",
+   "반전"
+  ],
+  "pattern": "사이다 반전",
+  "caution": "실제 드라마 재현 금지",
+  "photo_news": true,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/J1CKC755pZ8",
+    "views": 28375959,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/DVMr-v62cWc",
+    "views": 26989257,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 22,
+  "name": "반려동물",
+  "format": "강아지 일상",
+  "place": "따뜻한 거실 바닥",
+  "who": "흰 말티즈 강아지와 보호자",
+  "act": "새 방석을 보고 빙빙 돌다가 결국 옆 바닥에 눕는 장면",
+  "scene": "강아지가 방석 앞에서 고개를 갸웃하는 순간",
+  "hook": "방석을 샀는데 왜 거기서 자니",
+  "camera": "강아지 눈높이 로우앵글 → 보호자 반응",
+  "light": "부드러운 실내 조명",
+  "detail": "털 결, 눈망울, 꼬리 움직임",
+  "flow": [
+   "상황",
+   "귀여운 행동",
+   "보호자 반응"
+  ],
+  "pattern": "귀여운 반전 행동",
+  "caution": "",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/ITbFRNIZBIY",
+    "views": 172366713,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/Vf5YRvBdCW4",
+    "views": 21453843,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 23,
+  "name": "공연·전시",
+  "format": "전시 관람",
+  "place": "현대미술 전시장",
+  "who": "20대 한국 여성 관람객",
+  "act": "작품 사이를 걸으며 관람 포인트를 소개",
+  "scene": "어두운 공간에 조명 작품이 켜지는 순간",
+  "hook": "여기 사진 맛집이에요",
+  "camera": "뒷모습 팔로우 → 작품 앞 실루엣",
+  "light": "갤러리 스포트라이트",
+  "detail": "작품 질감, 그림자, 관람객 동선",
+  "flow": [
+   "공간 첫인상",
+   "포인트 3곳",
+   "관람 팁"
+  ],
+  "pattern": "공간 반전 + 관람 팁",
+  "caution": "실제 작품 복제 금지",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/Rt54_1m1IqQ",
+    "views": 1786202,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/lXxvB7wpvk8",
+    "views": 1640216,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "Threads",
+    "url": "https://www.threads.com/@bakserny/post/DhTrcUPH8Ub",
+    "views": 170000,
+    "basis": "기존 BENCHMARKS 기록"
+   }
+  ]
+ },
+ {
+  "no": 24,
+  "name": "문학·책",
+  "format": "책 추천",
+  "place": "햇살 드는 서재",
+  "who": "30대 한국 남성",
+  "act": "책 한 권을 펼쳐 인생을 바꾼 문장을 소개",
+  "scene": "책장을 넘기다 멈추는 손",
+  "hook": "이 책 읽고 바뀐 것 하나",
+  "camera": "책 클로즈업 → 인물 미디엄샷 돌리인",
+  "light": "창가 자연광",
+  "detail": "종이 질감, 밑줄, 커피잔",
+  "flow": [
+   "질문",
+   "핵심 메시지",
+   "추천 대상"
+  ],
+  "pattern": "인생 책 고백형",
+  "caution": "실제 표지 생략",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/Un_B1FcMdWo",
+    "views": 23618319,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/iiQR2l8kTwM",
+    "views": 14022720,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "Threads",
+    "url": "https://www.threads.com/@10x.dosi/post/DP7O3BNE1jF",
+    "views": 170000,
+    "basis": "기존 BENCHMARKS 기록"
+   }
+  ]
+ },
+ {
+  "no": 25,
+  "name": "음악",
+  "format": "노래 커버",
+  "place": "작은 홈스튜디오",
+  "who": "20대 한국 여성 보컬",
+  "act": "마이크 앞에서 감정을 담아 노래하는 장면",
+  "scene": "첫 소절에 눈을 감는 클로즈업",
+  "hook": "퇴근하고 딱 한 소절만",
+  "camera": "측면 클로즈업 → 정면 미디엄샷",
+  "light": "따뜻한 무드 조명",
+  "detail": "마이크 망, 머리카락, 입모양 정확도",
+  "flow": [
+   "의외의 상황",
+   "첫 소절",
+   "반응"
+  ],
+  "pattern": "의외의 실력 반전",
+  "caution": "실제 곡·가사 재현 금지",
+  "photo_news": true,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/gEpAxwEnANs",
+    "views": 56922123,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/7mXrqaPVf50",
+    "views": 34295356,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 26,
+  "name": "사회·정치",
+  "format": "뉴스 요약",
+  "place": "뉴스룸 앵커 데스크",
+  "who": "가상의 40대 한국 앵커",
+  "act": "오늘 이슈를 사실 중심으로 차분히 정리",
+  "scene": "앵커가 고개를 들어 카메라를 보는 순간",
+  "hook": "오늘 꼭 알아야 할 한 가지",
+  "camera": "정면 고정 → 천천히 돌리인 → 그래픽 여백",
+  "light": "중립 방송 조명",
+  "detail": "정장, 원고, 화면 여백",
+  "flow": [
+   "사실",
+   "배경",
+   "확인할 점"
+  ],
+  "pattern": "사실·의견 분리",
+  "caution": "특정 정치인 얼굴·선동 금지",
+  "photo_news": true,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/UYOfSx5eP2U",
+    "views": 15952884,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/ph5TR4x3MJI",
+    "views": 12562119,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 27,
+  "name": "만화·애니",
+  "format": "애니풍 짧은 이야기",
+  "place": "파스텔 톤 애니메이션 교실",
+  "who": "오리지널 2D 캐릭터 학생 두 명",
+  "act": "알람을 끄려다 엉뚱한 물건을 누르는 장면에 친구가 반응",
+  "scene": "캐릭터가 크게 놀라는 과장 표정",
+  "hook": "알람을 껐는데 왜 울리지?",
+  "camera": "평면 정면 구도 → 리액션 줌인",
+  "light": "밝은 셀 셰이딩",
+  "detail": "선 두께, 과장된 표정, 효과선",
+  "flow": [
+   "상황",
+   "엉뚱한 행동",
+   "반전 한마디"
+  ],
+  "pattern": "공감 개그",
+  "caution": "기존 캐릭터 모방 금지",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/9rVBlgGFaD8",
+    "views": 697133353,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/Iw8hgPHIuXQ",
+    "views": 55760525,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 28,
+  "name": "어학·외국어",
+  "format": "영어 표현",
+  "place": "카페 창가",
+  "who": "30대 한국 여성 영어 강사",
+  "act": "상황별 영어 표현 하나를 발음과 함께 알려줌",
+  "scene": "틀린 표현에 X, 맞는 표현에 O가 뜨는 장면",
+  "hook": "이 말 영어로 하면 이상해요",
+  "camera": "미디엄샷 → 입모양 클로즈업",
+  "light": "부드러운 카페 조명",
+  "detail": "입모양 정확도, 손짓, 커피잔",
+  "flow": [
+   "틀린 표현",
+   "맞는 표현",
+   "따라 말하기"
+  ],
+  "pattern": "흔한 실수 교정형",
+  "caution": "",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/pNNCmr8YEig",
+    "views": 52315812,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/C37PZrHk95w",
+    "views": 38934000,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "Threads",
+    "url": "https://www.threads.com/@copybabara/post/DbSTCUpifXO",
+    "views": 140000,
+    "basis": "기존 BENCHMARKS 기록"
+   }
+  ]
+ },
+ {
+  "no": 29,
+  "name": "원예·재배",
+  "format": "식물 키우기",
+  "place": "햇살 드는 베란다 텃밭",
+  "who": "60대 한국 남성",
+  "act": "토마토 곁순을 따며 이유를 설명",
+  "scene": "곁순을 손가락으로 똑 따는 클로즈업",
+  "hook": "이 작은 순, 그냥 둬도 될까요?",
+  "camera": "손 매크로 → 인물 미디엄샷 → 열매 와이드",
+  "light": "맑은 아침 자연광",
+  "detail": "잎맥, 물방울, 흙 질감",
+  "flow": [
+   "문제",
+   "손동작 1개",
+   "결과"
+  ],
+  "pattern": "관리 질문형",
+  "caution": "수확량 보장 금지",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/zgyOui5tXY0",
+    "views": 4897486,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/cJfOo_V29cw",
+    "views": 4541735,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "Threads",
+    "url": "https://www.threads.com/@ashein18/post/DgOwIPcE9R9",
+    "views": 280000,
+    "basis": "기존 BENCHMARKS 기록"
+   }
+  ]
+ },
+ {
+  "no": 30,
+  "name": "사진",
+  "format": "사진 잘 찍는 법",
+  "place": "여행지 벤치",
+  "who": "20대 한국 여성",
+  "act": "폰 타이머와 삼각대로 혼자 전신 사진을 찍는 과정을 보여줌",
+  "scene": "폰 화면 속 결과물이 공개되는 순간",
+  "hook": "부탁할 사람이 없을 때 찍는 법",
+  "camera": "삼각대 시점 → 폰 화면 → 결과 사진 전환",
+  "light": "골든아워",
+  "detail": "폰 각도, 손 위치, 결과 사진 구도",
+  "flow": [
+   "결과 먼저",
+   "각도",
+   "포즈 2개"
+  ],
+  "pattern": "결과 선공개 + 따라하기",
+  "caution": "",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/ofRbNDo-dY4",
+    "views": 8646972,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/9eS4gy-55a0",
+    "views": 5670451,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 31,
+  "name": "좋은글·이미지",
+  "format": "명언 영상",
+  "place": "새벽 바닷가",
+  "who": "뒷모습의 70대 한국 남성",
+  "act": "수평선을 바라보며 천천히 걷는 장면",
+  "scene": "해가 수평선 위로 떠오르는 순간",
+  "hook": "오늘은 천천히 가도 됩니다",
+  "camera": "뒷모습 와이드 → 천천히 상승",
+  "light": "일출 역광",
+  "detail": "파도 거품, 바람, 발자국",
+  "flow": [
+   "한 문장",
+   "여백",
+   "마지막 한 줄"
+  ],
+  "pattern": "짧은 위로 한 문장",
+  "caution": "짧은 문장 자막 여백",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/evmINnUAoY8",
+    "views": 6732152,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/ZXqsfso5DE8",
+    "views": 5546892,
+    "basis": "제목·조회수"
+   }
+  ]
+ },
+ {
+  "no": 32,
+  "name": "미술·디자인",
+  "format": "드로잉 과정",
+  "place": "흰 책상 위 스케치북",
+  "who": "오리지널 캐릭터를 그리는 손",
+  "act": "유리펜으로 한 번에 그림을 완성하는 과정",
+  "scene": "마지막 선 하나로 그림이 완성되는 순간",
+  "hook": "펜 하나로 끝까지",
+  "camera": "탑뷰 고정 → 펜 끝 매크로 → 완성 들어 보이기",
+  "light": "부드러운 확산광",
+  "detail": "잉크 번짐, 종이 결, 펜 반사",
+  "flow": [
+   "결과",
+   "과정 타임랩스",
+   "도구"
+  ],
+  "pattern": "완성 과정 만족감",
+  "caution": "기존 작품 모방 금지",
+  "photo_news": false,
+  "refs": [
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/kep_0OuJynI",
+    "views": 44961900,
+    "basis": "제목·조회수"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/shorts/IrgCwOVYhB8",
+    "views": 38051410,
+    "basis": "제목·조회수"
+   }
+  ]
+ }
+]
