@@ -36,3 +36,28 @@ flowchart LR
 - 프롬프트에 있는 GitHub 주소를 앱이 자동으로 읽는다고 보장할 수 없어서, 각 프롬프트만 복사해도 작동하게 만들었습니다.
 - `reverse.py`는 컷 길이를 잽니다. 원본 프롬프트나 Higgsfield·Seedance 모델을 복원하지 않습니다.
 - 32개 프롬프트로 실제 영상을 만들어 비교한 결과는 아직 없습니다.
+
+## 영상 생성 파이프라인 (`video/generate.py`)
+
+공개 논문 초록([Seedance 1.0](https://arxiv.org/abs/2506.09113), [Seedance 1.5 pro](https://arxiv.org/abs/2512.13507))에 나온 단계를 참고해 독립적으로 구현했습니다. Seedance의 모델 파일이나 코드는 들어 있지 않으며, 같은 화질을 보장하지 않습니다.
+
+| 논문에 공개된 기능 | 이 저장소의 구현 | 차이 |
+|---|---|---|
+| 여러 컷을 한 번에 생성 | 카테고리 → 4컷 콘티 → 앞 컷의 마지막 장면을 다음 컷에 전달 | 컷을 하나씩 만들어 연결 |
+| 글·이미지로 영상 생성을 한 모델에서 처리 | `wan`: 첫 컷은 글, 다음 컷은 이미지로 시작 | 공개 모델 Wan2.2 TI2V-5B 사용 |
+| 상세한 장면 설명 | `categories.json` + `engine.json` | 규칙으로 작성 |
+| 보상 모델로 품질 학습 | 후보를 여러 개 만들어 선명도와 앞 컷 연결 점수로 선택 | 학습 없음. 손·얼굴 오류는 사람이 확인 |
+| 영상·음성 동시 생성, 입 모양 맞춤 | 음성 파일을 마지막에 합침 | 입 모양은 맞추지 않음 |
+| 증류로 속도 향상 | 없음 | 미구현 |
+
+```bash
+# 뮤즈·피클·힉스필드에서 받은 1.mp4~4.mp4를 연결 (2b.mp4처럼 후보 추가 가능)
+python video/generate.py 5 out --clips clips --voice voice.mp3
+# NVIDIA GPU에서 직접 생성 (모델 약 34GB 다운로드, 실제 생성은 아직 미검증)
+pip install -r video/requirements-gpu.txt
+python video/generate.py 5 out --backend wan --topic "무선 청소기" --takes 2
+# 모델 없이 연결 과정만 점검
+python video/generate.py 5 out --backend test --seconds 1
+```
+
+결과는 `out/final.mp4`, 컷별 점수와 프롬프트는 `out/report.json`에 저장됩니다. `--reference`에는 본인, 동의받은 사람, 제품 사진만 사용하세요.
