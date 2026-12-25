@@ -24,7 +24,9 @@ def probe(path):
     v = next((s for s in d["streams"] if s["codec_type"] == "video"), None)
     if not v:
         raise ValueError("영상 트랙이 없습니다.")
+    num, den = (int(x) for x in v.get("avg_frame_rate", "0/1").split("/"))
     return {"width": v["width"], "height": v["height"], "duration": float(d["format"]["duration"]),
+            "fps": num / den if den and num else None,
             "audio": any(s["codec_type"] == "audio" for s in d["streams"])}
 
 
