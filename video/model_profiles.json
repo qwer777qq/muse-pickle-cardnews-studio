@@ -1,0 +1,59 @@
+{
+ "note": "2026-12-25 Higgsfield 화면에서 읽은 한도·크레딧과 같은 지시문 1회씩의 측정값. 할인 가격이라 바뀔 수 있음. 표본이 적어 순위가 아님",
+ "models": {
+  "seedance-2.6": {
+   "label": "Seedance 2.6",
+   "min_seconds": 4,
+   "max_seconds": 30,
+   "tested": "5초 720p 9:16",
+   "credits_per_second": 7,
+   "list_credits_per_second": 8,
+   "checked": "2026-12-25"
+  },
+  "kling-4.5": {
+   "label": "Kling 4.5 Preview",
+   "min_seconds": 3,
+   "max_seconds": 45,
+   "tested": "5초 1080p 9:16",
+   "credits_per_second": 2.5,
+   "list_credits_per_second": 7.75,
+   "checked": "2026-12-25"
+  },
+  "muse-2.0": {
+   "label": "Muse Video 2.0",
+   "min_seconds": 4,
+   "max_seconds": 30,
+   "tested": "5초 720p 9:16, 30초 720p 16:9",
+   "credits_per_second": 1,
+   "list_credits_per_second": 2.75,
+   "checked": "2026-12-25"
+  }
+ },
+ "cut_test": {
+  "prompt": "5초, 2초에 컷 전환 지시, 같은 한국어 지시문 1회씩",
+  "cut_seconds": {
+   "seedance-2.6": 1.54,
+   "kling-4.5": 2.0,
+   "muse-2.0": 1.96
+  }
+ },
+ "long_test": {
+  "model": "muse-2.0",
+  "prompt": "30초, 5초마다 컷 전환 지시, 6장면",
+  "asked": [
+   5,
+   10,
+   15,
+   20,
+   25
+  ],
+  "measured": [
+   5.0,
+   10.04,
+   16.88,
+   23.62,
+   26.46
+  ],
+  "note": "11.08초의 검출은 가게 불이 켜지는 순간이라 뺌"
+ }
+}
