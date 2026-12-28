@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "kind": "lecture",
+  "title": "실제 화면으로 따라 하는 강의",
+  "presenter": null,
+  "font": null,
+  "output": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "speed": 1.0
+  },
+  "layout": {
+    "background": "#101c2c",
+    "accent": "#ffd54a",
+    "brand": "",
+    "screen": [
+      700,
+      96,
+      520,
+      900
+    ],
+    "presenter": [
+      1440,
+      680,
+      448,
+      320
+    ]
+  },
+  "references": [],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "오늘 볼 실제 결과",
+      "notes": [
+        "화면에서 확인할 것"
+      ],
+      "narration": "여기에 실제 설명할 원고를 적습니다.",
+      "duration": null,
+      "screen": {
+        "file": "media/screen.mp4",
+        "kind": "video",
+        "start": 0,
+        "end": null,
+        "crop": null
+      },
+      "audio": {
+        "mode": "source",
+        "file": null,
+        "start": 0,
+        "end": null
+      },
+      "captions": []
+    }
+  ]
+}

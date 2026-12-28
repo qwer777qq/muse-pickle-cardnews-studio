@@ -1,5 +1,7 @@
 # 영상 프롬프트 구조
 
+**원본 유지형 편집과 출고 검수:** [중립형 워크플로](workflow/README.md) · [계층·어댑터·상태 설계](workflow/ARCHITECTURE.md). 기존 생성/연결 도구를 변경하지 않고 `python -m video.workflow`로 사용할 수 있습니다.
+
 저장소 하나에서 카드뉴스와 영상을 함께 관리합니다. 카테고리 번호 32개도 같습니다.
 
 ```mermaid
