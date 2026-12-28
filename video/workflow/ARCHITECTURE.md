@@ -1,5 +1,11 @@
 # 제작 절차를 코드로 옮긴 구조
 
+## 롱폼 강의 경로
+
+`lecture-init → lecture-prepare → 실제 화면/음성 준비 → lecture-render → review`.
+
+`lecture.py`는 기존 다중 컷 생성용 `longform.py`와 별개다. 중앙의 실제 세로 미러링을 16:9 무대에 넣고 오른쪽에 제공된 강사 정지 사진을 배치한다. 원고는 외부 음성 생성/녹음 준비용이며, 파일 없는 원고를 음성 완료로 처리하지 않는다. 챕터별 시간·자막을 배속과 함께 환산하고 PCM 중간 파일을 거쳐 최종 AAC를 한 번 인코딩한다. [독립형 기술 세트와 설정](../lecture-kit/SKILL.md)을 참고한다.
+
 ```mermaid
 flowchart LR
     B[검색 API·원문·표본 관찰] --> J[중립형 job.json]

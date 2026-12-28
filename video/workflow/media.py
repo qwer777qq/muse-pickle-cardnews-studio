@@ -1,16 +1,15 @@
 """Local media effects. No network downloads, model calls or shell interpolation."""
 import hashlib
 import json
-import math
-import struct
+import re
 import subprocess
 from fractions import Fraction
 from pathlib import Path
 
 
 # @effect
-def run(args, binary=False):
-    result = subprocess.run([str(a) for a in args], capture_output=True, timeout=600)
+def run(args, binary=False, cwd=None, timeout=600):
+    result = subprocess.run([str(a) for a in args], capture_output=True, timeout=timeout, cwd=cwd)
     if result.returncode:
         raise RuntimeError(result.stderr.decode("utf-8", "replace")[-2000:])
     return result.stdout if binary else result.stdout.decode("utf-8", "replace")
@@ -82,23 +81,32 @@ def render_command(job, timing, picture, source, target, generated):
 
 # @effect
 def audio_levels(path):
-    # Preserve native channels: neither mono upmix attenuation nor stereo downmix
-    # cancellation may hide a sample that exceeds digital full scale.
-    pcm = run(["ffmpeg", "-v", "error", "-i", path, "-vn", "-ar", "48000",
-               "-f", "f32le", "pipe:1"], binary=True)
-    peak, total, count = 0.0, 0.0, 0
-    for (sample,) in struct.iter_unpack("<f", pcm):
-        if not math.isfinite(sample):
-            raise ValueError("Non-finite audio sample")
-        peak, total, count = max(peak, abs(sample)), total + sample * sample, count + 1
-    return {"sample_peak": peak, "rms": math.sqrt(total / count) if count else 0,
-            "samples": count, "direct_listening": False}
+    # Native-channel astats streams inside FFmpeg: a two-hour lecture must not
+    # allocate its complete PCM in Python, nor remix channels and hide peaks.
+    result = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-vn",
+                             "-af", "astats=metadata=0:reset=0", "-f", "null", "-"],
+                            capture_output=True, timeout=3600)
+    log = result.stderr.decode("utf-8", "replace")
+    if result.returncode or "Overall" not in log:
+        raise RuntimeError("Audio measurement failed: " + log[-1000:])
+    overall = log.rsplit("Overall", 1)[1]
+    def metric(label):
+        match = re.search(re.escape(label) + r":\s*([^\s]+)", overall)
+        if not match:
+            raise ValueError("Missing audio statistic: " + label)
+        return float(match.group(1))
+    if metric("Number of NaNs") or metric("Number of Infs"):
+        raise ValueError("Non-finite audio sample")
+    peak_db, rms_db = metric("Peak level dB"), metric("RMS level dB")
+    return {"sample_peak": 10 ** (peak_db / 20), "rms": 10 ** (rms_db / 20),
+            "samples": int(metric("Number of samples")), "sample_count_scope": "per_channel",
+            "measurement": "native_channel_streaming_astats", "direct_listening": False}
 
 
 # @effect
 def technical_qa(path, job, timing, out):
     info = probe(path)
-    run(["ffmpeg", "-v", "error", "-xerror", "-i", path, "-f", "null", "-"])
+    run(["ffmpeg", "-v", "error", "-xerror", "-i", path, "-f", "null", "-"], timeout=3600)
     o = job["output"]
     checks = {
         "full_decode": True, "dimensions": (info["width"], info["height"]) == (o["width"], o["height"]),

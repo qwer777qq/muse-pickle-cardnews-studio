@@ -9,7 +9,7 @@ from . import pipeline, spec
 
 # @effect
 def main(argv=None):
-    p = argparse.ArgumentParser(description="중립형 단일 클립 제작: 준비 → 외부 생성본 등록 → 후처리 → 검수. 자동 게시 없음.")
+    p = argparse.ArgumentParser(description="중립형 숏폼·롱폼 제작: 준비 → 실제 자산 연결 → 편집 → 검수. 자동 생성·게시 없음.")
     sub = p.add_subparsers(dest="command", required=True)
     init = sub.add_parser("init", help="중립형 작업 JSON 생성")
     init.add_argument("job", type=Path)
@@ -35,14 +35,27 @@ def main(argv=None):
     review.add_argument("--visual", choices=["pass", "fail"], required=True)
     review.add_argument("--audio", choices=["pass", "fail", "not_applicable"], required=True)
     review.add_argument("--notes", required=True)
+    lecture_init = sub.add_parser("lecture-init", help="16:9 롱폼 강의·중앙 미러링 설정 생성")
+    lecture_init.add_argument("job", type=Path)
+    for command in ("lecture-prepare", "lecture-render"):
+        lp = sub.add_parser(command, help="롱폼 요청서 준비" if command.endswith("prepare") else "실제 강의 자산으로 조립·검수")
+        lp.add_argument("job", type=Path)
+        lp.add_argument("--out", type=Path, required=True)
     a = p.parse_args(argv)
     try:
-        if a.command == "init":
-            job = spec.validate(spec.template(a.mode, a.category))
+        if a.command in ("init", "lecture-init"):
+            if a.command == "lecture-init":
+                from . import lecture
+                job = lecture.validate(lecture.template())
+            else:
+                job = spec.validate(spec.template(a.mode, a.category))
             a.job.parent.mkdir(parents=True, exist_ok=True)
             with a.job.open("x", encoding="utf-8") as f:
                 json.dump(job, f, ensure_ascii=False, indent=2)
             result = a.job
+        elif a.command in ("lecture-prepare", "lecture-render"):
+            from . import lecture
+            result = lecture.prepare(a.job, a.out) if a.command == "lecture-prepare" else lecture.render(a.job, a.out)
         elif a.command == "prepare":
             result = pipeline.prepare(a.job, a.out)
         elif a.command == "register":
